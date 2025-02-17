@@ -1,6 +1,6 @@
 # Brazo Robótico Controlado por Botones y Bluetooth con ESP32 y Arduino
 
-![BRAZO](https://cdn.thingiverse.com/renders/33/72/7c/da/ba/70b639100d28083dffa3de198c7714a1_display_large.JPG)
+<img src="https://cdn.thingiverse.com/renders/33/72/7c/da/ba/70b639100d28083dffa3de198c7714a1_display_large.JPG" width="400">
 
 ## 1. Descripción General
 Este proyecto consiste en un **brazo robótico** que puede moverse mediante botones físicos y, como mejora,
