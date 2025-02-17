@@ -1,4 +1,4 @@
-# Brazo Robótico Controlado por Botones y Bluetooth con ESP32 y Arduino
+# RoboFlex(Brazo Robótico Controlado por Botones y Bluetooth con ESP32 y Arduino)
 
 <img src="https://cdn.thingiverse.com/renders/33/72/7c/da/ba/70b639100d28083dffa3de198c7714a1_display_large.JPG" width="300">
 <img src="https://cdn.thingiverse.com/renders/30/25/57/c7/94/55d0a9598215d0b61d296acb0aa32dd2_display_large.jpg" width="200">
