@@ -68,9 +68,3 @@ El LED RGB **cambia de color** en función de las combinaciones binarias activad
 - Conectar las **baterías LiPo** a los Arduinos y servos.
 - Encender el sistema y probar el **modo manual y Bluetooth**.
 - Verificar la caja musical y el cambio de colores en el LED RGB.
-
-## 6. Conclusión
-Este proyecto combina **robótica, programación y electrónica**, permitiendo a cualquier persona, incluso sin conocimientos previos,
-construir y programar su propio **brazo robótico interactivo**. Su diseño modular facilita mejoras futuras, como agregar sensores o mejorar la app.
-
-👉 **¡Con este proyecto cualquiera puede aprender sobre robótica y control de sistemas de forma sencilla y divertida!**
