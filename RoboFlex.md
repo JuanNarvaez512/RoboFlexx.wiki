@@ -35,7 +35,7 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 ### **Software**
 - **Arduino IDE** (para programar el ESP32 y Arduino)
 
-<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.es%2FArduino-UNO-A000066-microcontrolador-ATmega328%2Fdp%2FB008GRTSV6&psig=AOvVaw0A2XkHZwSW8jaMFa5HKIzT&ust=1739879433470000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPjn4I7SyosDFQAAAAAdAAAAABAE" width="300">
+<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.rs online.com%2Fweb%2Fp%2Farduino%2F7697409&psig=AOvVaw0A2XkHZwSW8jaMFa5HKIzT&ust=1739879433470000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPjn4I7SyosDFQAAAAAdAAAAABAf" width="300">
 
 - **MIT App Inventor** (para la app móvil)
 - Bibliotecas necesarias:
