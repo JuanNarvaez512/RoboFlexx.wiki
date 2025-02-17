@@ -25,7 +25,9 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 ### **Hardware**
 - **ESP32-WROOM**
 - **Arduino UNO o Mega** 
+
 <img src="https://www.tibot.es/2196-large_default/arduino-uno-rev3.jpg" width="150">
+
 - **5 Servomotores** (uno por dedo)
 - **Botones físicos** con resistencias pull-up
 - **Buzzer** (zumbador)
