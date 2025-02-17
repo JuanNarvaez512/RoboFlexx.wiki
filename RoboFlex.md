@@ -12,7 +12,7 @@ El sistema está basado en **ESP32 y Arduino**, donde el **ESP32 recibe comandos
 que mueve los **cinco servomotores** del brazo. Además, el proyecto integra una **caja musical**, la cual genera sonidos con un **buzzer**,
 y un **LED RGB**, que cambia de color según combinaciones binarias.
 
-<img src="https://cdn.thingiverse.com/renders/ac/74/d3/76/50/7cde7099b2ca738cb13a06063afac9ae_display_large.JPG" width="100">
+<img src="https://cdn.thingiverse.com/renders/ac/74/d3/76/50/7cde7099b2ca738cb13a06063afac9ae_display_large.JPG" width="150">
 
 ## 2. Características Clave
 ✅ **Control manual:** Se utilizan botones físicos conectados al Arduino para mover cada dedo del brazo robótico.  
