@@ -1,8 +1,8 @@
 # Brazo Robótico
 
-<img src="https://cdn.thingiverse.com/renders/33/72/7c/da/ba/70b639100d28083dffa3de198c7714a1_display_large.JPG" width="300">
-<img src="https://cdn.thingiverse.com/renders/30/25/57/c7/94/55d0a9598215d0b61d296acb0aa32dd2_display_large.jpg" width="200">
-<img src="https://cdn.thingiverse.com/renders/40/76/e4/e1/31/81b65afcc5694298a5e610125f306c5a_display_large.JPG" width="300">
+<img src="https://cdn.thingiverse.com/renders/33/72/7c/da/ba/70b639100d28083dffa3de198c7714a1_display_large.JPG" width="400">
+<img src="https://cdn.thingiverse.com/renders/30/25/57/c7/94/55d0a9598215d0b61d296acb0aa32dd2_display_large.jpg" width="300">
+<img src="https://cdn.thingiverse.com/renders/40/76/e4/e1/31/81b65afcc5694298a5e610125f306c5a_display_large.JPG" width="400">
 
 ## 1. Descripción General
 Este proyecto consiste en un **brazo robótico** que puede moverse mediante botones físicos y, como mejora,
@@ -12,7 +12,7 @@ El sistema está basado en **ESP32 y Arduino**, donde el **ESP32 recibe comandos
 que mueve los **cinco servomotores** del brazo. Además, el proyecto integra una **caja musical**, la cual genera sonidos con un **buzzer**,
 y un **LED RGB**, que cambia de color según combinaciones binarias.
 
-<img src="https://cdn.thingiverse.com/renders/ac/74/d3/76/50/7cde7099b2ca738cb13a06063afac9ae_display_large.JPG" width="150">
+<img src="https://cdn.thingiverse.com/renders/ac/74/d3/76/50/7cde7099b2ca738cb13a06063afac9ae_display_large.JPG" width="200">
 
 ## 2. Características Clave
 ✅ **Control manual:** Se utilizan botones físicos conectados al Arduino para mover cada dedo del brazo robótico.  
@@ -26,7 +26,7 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 - **ESP32-WROOM**
 - **Arduino UNO o Mega** 
 
-<img src="https://www.tibot.es/2196-large_default/arduino-uno-rev3.jpg" width="250">
+<img src="https://www.tibot.es/2196-large_default/arduino-uno-rev3.jpg" width="200">
 
 - **5 Servomotores** (uno por dedo)
 - **Botones físicos** con resistencias pull-up
