@@ -41,7 +41,7 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 
 - **Buzzer** (zumbador)
 
-<img src="https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/405/PKM22EPPH4002-B0.JPG" width="200">
+<img src="https://media.rs-online.com/F5168252-01.jpg" width="200">
 
 - **LED RGB**
 
