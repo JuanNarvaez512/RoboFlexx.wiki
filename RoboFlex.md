@@ -32,6 +32,9 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 <img src="https://www.tibot.es/2196-large_default/arduino-uno-rev3.jpg" width="200">
 
 - **5 Servomotores** (uno por dedo)
+
+<img src="https://s.alicdn.com/@sc04/kf/H78f242eb20b64c9b93829d5dad82812en.jpg_720x720q50.jpg" width="200">
+
 - **Botones físicos** con resistencias pull-up
 - **Buzzer** (zumbador)
 - **LED RGB**
