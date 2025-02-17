@@ -35,10 +35,22 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 
 <img src="https://s.alicdn.com/@sc04/kf/H78f242eb20b64c9b93829d5dad82812en.jpg_720x720q50.jpg" width="200">
 
-- **Botones físicos** con resistencias pull-up
+- **Botones Switches **
+
+<img src="https://m.media-amazon.com/images/I/51mwo8LoItL._AC_SX679_.jpg" width="200">
+
 - **Buzzer** (zumbador)
+
+<img src="https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/405/PKM22EPPH4002-B0.JPG" width="200">
+
 - **LED RGB**
+
+<img src="https://m.media-amazon.com/images/I/51mwo8LoItL._AC_SX679_.jpg" width="200">
+
 - **Baterías LiPo** y reguladores de voltaje
+
+<img src="https://m.media-amazon.com/images/I/51mwo8LoItL._AC_SX679_.jpg" width="200">
+
 - **Cables y conectores**
 
 ### **Software**
