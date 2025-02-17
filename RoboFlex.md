@@ -24,7 +24,7 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 ## 3. Componentes Necesarios
 ### **Hardware**
 - **ESP32-WROOM**
-- **Arduino UNO o Mega**
+- **Arduino UNO o Mega** <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.rs-online.com%2Fweb%2Fp%2Farduino%2F7697409&psig=AOvVaw0A2XkHZwSW8jaMFa5HKIzT&ust=1739879433470000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPjn4I7SyosDFQAAAAAdAAAAABAf" width="150">
 - **5 Servomotores** (uno por dedo)
 - **Botones físicos** con resistencias pull-up
 - **Buzzer** (zumbador)
@@ -34,9 +34,6 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 
 ### **Software**
 - **Arduino IDE** (para programar el ESP32 y Arduino)
-
-<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.rs online.com%2Fweb%2Fp%2Farduino%2F7697409&psig=AOvVaw0A2XkHZwSW8jaMFa5HKIzT&ust=1739879433470000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPjn4I7SyosDFQAAAAAdAAAAABAf" width="300">
-
 - **MIT App Inventor** (para la app móvil)
 - Bibliotecas necesarias:
   - `ServoESP32`
