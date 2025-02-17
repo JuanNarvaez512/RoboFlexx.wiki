@@ -45,7 +45,7 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 
 - **LED RGB**
 
-<img src="https://m.media-amazon.com/images/I/51mwo8LoItL._AC_SX679_.jpg" width="200">
+<img src="https://www.turibot.es/images/thumbs/0005105_diodo-led-rgb-5mm-10uds_600.jpeg" width="200">
 
 - **Baterías LiPo** y reguladores de voltaje
 
