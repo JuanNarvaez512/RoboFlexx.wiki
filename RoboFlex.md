@@ -24,6 +24,9 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 ## 3. Componentes Necesarios
 ### **Hardware**
 - **ESP32-WROOM**
+
+<img src="https://www.az-delivery.de/cdn/shop/files/esp32-nodemcu-module-wlan-wifi-dev-kit-c-development-board-mit-cp2102-und-usb-c-anschluss-esp-32-esp32-wroom-32-kompatibel-mit-arduino-830819.jpg?v=1732745705&width=1200" width="200">
+
 - **Arduino UNO o Mega** 
 
 <img src="https://www.tibot.es/2196-large_default/arduino-uno-rev3.jpg" width="200">
