@@ -15,11 +15,11 @@ y un **LED RGB**, que cambia de color según combinaciones binarias.
 <img src="https://cdn.thingiverse.com/renders/ac/74/d3/76/50/7cde7099b2ca738cb13a06063afac9ae_display_large.JPG" width="200">
 
 ## Características Clave
-✅ **Control manual:** Se utilizan botones físicos conectados al Arduino para mover cada dedo del brazo robótico.  
-✅ **Control Bluetooth:** Una aplicación móvil permite controlar los movimientos del brazo desde un teléfono.  
-✅ **Caja musical:** Un **zumbador** genera sonidos basados en combinaciones binarias.  
-✅ **LED RGB:** Ilumina con diferentes colores dependiendo de las combinaciones binarias activadas.  
-✅ **Alimentación:** Se usan **baterías LiPo** para suministrar energía a los Arduinos y a las placas diseñadas.  
+**-Control manual:** Se utilizan botones físicos conectados al Arduino para mover cada dedo del brazo robótico.  
+**-Control Bluetooth:** Una aplicación móvil permite controlar los movimientos del brazo desde un teléfono.  
+**-Caja musical:** Un **zumbador** genera sonidos basados en combinaciones binarias.  
+**-LED RGB:** Ilumina con diferentes colores dependiendo de las combinaciones binarias activadas.  
+**-Alimentación:** Se usan **baterías LiPo** para suministrar energía a los Arduinos y a las placas diseñadas.  
 
 ## Componentes Necesarios
 ### **Hardware** 
@@ -80,7 +80,7 @@ Cuando un botón es presionado, el servo correspondiente **mueve el dedo a una p
 3. **Cuando se presiona un botón, el dedo se cierra**, moviendo el servo a un ángulo predefinido (por ejemplo, **20°**).
 4. **Cuando se vuelve a pulsar el botón, el dedo regresa a su posición original** (por ejemplo, **180°**).
 
-#### **Código Explicado**
+#### **Explicación de código**
 - Se definen los **pines de los servos y botones**.
 - Se crea un objeto **Servo** para cada dedo.
 - Se crean 2 variable para cada servo **valores de movimiento mínimos y máximos de los servos**.
@@ -98,12 +98,12 @@ Desde la app en el móvil, el usuario selecciona un movimiento y el ESP32 **env�
 4. Luego, el ESP32 **convierte estos valores** a **grados** y los envía al Arduino por comunicación serial mediante los pines Rx y Tx.
 5. El Arduino procesa los valores y ajusta la posición de los **servomotores** según los comandos recibidos.
 
-#### **Código en el ESP32**
+#### **Explicación de código ESP32 **
 - **Recibe comandos** de la aplicación móvil a través de Bluetooth.
 - **Convierte valores** de los sliders de la app (0-255) a grados (0-180).
 - **Envía los valores** en un mensaje estructurado al Arduino para el control de los servos.
 
-#### **Código en el Arduino**
+#### **Explicación de código ARDUINO**
 - **Lee los datos seriales** enviados por el ESP32.
 - **Procesa los valores** y extrae los grados de cada dedo.
 - **Mueve los servomotores** a la posición indicada por la app.
