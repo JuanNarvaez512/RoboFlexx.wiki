@@ -113,14 +113,14 @@ Este método permite un control fluido y preciso del brazo robótico desde cualq
 ### **🔹MIT App Inventor**
 MIT App Inventor se ha utilizado para crear una aplicación que **se conecta por Bluetooth con el ESP32** y envía comandos que permiten controlar los servomotores del brazo robótico.
 
-##### **1. Bloques de Conexión Bluetooth**
+##### **Bloques de Conexión Bluetooth**
 Estos bloques gestionan la **búsqueda, selección y conexión** con el ESP32.
 
 - **Bloque "DISPOSITIVOS → AntesDeSeleccionar"**: Muestra una lista de **dispositivos Bluetooth disponibles**.
 - **Bloque "CONECTAR → Clic"**: Conecta al ESP32 cuando el usuario selecciona un dispositivo.
 - **Bloque "Screen1 → Iniciar"**: Inicializa la interfaz y estados de conexión al abrir la app.
 
-##### **2. Bloques de Control de los Servos**
+##### **Bloques de Control de los Servos**
 Estos bloques manejan los **sliders de la aplicación**, permitiendo al usuario ajustar la posición de los dedos del brazo robótico.
 
 - **Bloque "ÍNDICE → PosiciónCambiada"**: 
@@ -130,7 +130,7 @@ Estos bloques manejan los **sliders de la aplicación**, permitiendo al usuario 
 - **Bloque "CORAZÓN → PosiciónCambiada"**: Controla el dedo **corazón**, enviando `CORAZON:valor`.
 - **Bloque "ANULAR → PosiciónCambiada"**: Maneja el **anular**, enviando `ANULAR:valor`.
 
-##### **3. Comunicación Bluetooth con ESP32**
+##### **Comunicación Bluetooth con ESP32**
 1. **El usuario se conecta al ESP32** desde la app seleccionando el dispositivo Bluetooth.
 2. **Mueve los sliders** en la interfaz para controlar los dedos.
 3. **Cada ajuste de un slider genera un mensaje** como `INDICE:100`.
